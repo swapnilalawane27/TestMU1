@@ -1,0 +1,9 @@
+<suite name="PlaygroundSuite">
+  <test name="PlaygroundTests">
+    <classes>
+      <class name="com.testmu.SimpleFormDemoTestNG"/>
+      <class name="com.testmu.SliderDemoTestNG"/>
+      <class name="com.testmu.InputForm"/>
+    </classes>
+  </test>
+</suite>
